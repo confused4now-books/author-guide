@@ -14,7 +14,7 @@ The three places you will meet:
 | --- | --- | --- |
 | The portal | [confused4now.org](https://confused4now.org) | All the books on the platform, and the form to request a new one |
 | The author site | [author.confused4now.org](https://author.confused4now.org) | Where you and your co-authors work on your book |
-| Your book's site | `<your-book>.confused4now.org` | What readers see, annotate and suggest edits on |
+| Your book's site | `<your-book>.confused4now.org` | What readers see and suggest changes on |
 
 ## A. Before you start
 
@@ -202,7 +202,7 @@ Your book has two versions. **Drafts** is your working copy: everything you do o
 
 Then press the big **Publish N changes** button. If it can't be pressed, the reason is written right above it. While it works it says **Publishing… readers will see it in about 3 minutes**, then **Published**, with links to the changed chapters on the live site. If something goes wrong, it says what, with **Try again**.
 
-Everything in the drafts goes, whoever made it, so agree with your co-authors who publishes. Publish when a coherent set of changes is ready, not after every edit: readers' annotations are attached to the live text, so heavily rewriting a published passage can detach notes readers made on it.
+Everything in the drafts goes, whoever made it, so agree with your co-authors who publishes. Publish when a coherent set of changes is ready, not after every edit: each publish is a version readers can step through in the page's history, so fewer, fuller versions read better.
 
 ### Book, Paper, Report or Article
 
@@ -215,7 +215,7 @@ Suggestions from readers appear at the top of **Drafts**. On **Chapters**, each 
 | Item | Where it comes from | What you can do |
 | --- | --- | --- |
 | **Reader suggestions** | Readers using **Edit this page** on the book site | **View changes**, then **Accept** (it goes into the drafts) or **Decline…** |
-| **Written suggestions** and **notes** | Readers using **Suggest an edit** on the book site | Open one: **Accept: I'll make the change**, then **I've made the change** once it's done; **Make this change and thank the reader** when the reader wrote an exact replacement; or **Decline…** |
+| **Written suggestions** and **notes** | Readers using **Note to the authors** on the book site | Open one: **Accept: I'll make the change**, then **I've made the change** once it's done; **Make this change and thank the reader** when the reader wrote an exact replacement; or **Decline…** |
 
 **Declining needs a reason.** **Decline…** asks *Why is this being declined?* (at least 10 characters, at most 1000). The reason is public, with your name: on GitHub and in the book's history, where anyone can see what was declined and why. The reader is also thanked.
 
@@ -237,7 +237,7 @@ Someone listed with **needs an email address** joined before email sign-in. They
 
 ## N. History and restoring
 
-Nothing is ever lost. **History** lists every change to the book: who made it, when, and whether it is live yet or still waiting in drafts. Each chapter also has its own history: **History of this page**, under the editor.
+Nothing is ever lost. **History** shows, first, what readers see: the book's grid of pages by month, or, for one chapter (**History of this page**, under the editor), the page itself as it was at each publish, with ‹ › through its versions, what changed marked in the text, **Next change** and **Compare with…**. Below that it lists every change to the book: who made it, when, and whether it is live yet or still waiting in drafts.
 
 - Open any revision to see exactly what changed, or the whole page as it was.
 - **Restore this version** opens that older text in the editor, which saves it to the drafts as a new change; the later revisions stay in the history.
@@ -250,13 +250,12 @@ It helps to know what your readers see, so you can point students to it.
 
 | Feature | What the reader does | Where it reaches you |
 | --- | --- | --- |
-| **Annotations** | Highlights and comments on any passage with [Hypothes.is](https://web.hypothes.is), in a sidebar on the page (needs a free Hypothes.is account) | Visible on the page to everyone using Hypothes.is |
-| **Suggest an edit** | Proposes a correction through a short form, without any account (a name is optional and is shown publicly if given) | Drafts › Written suggestions |
-| **Edit this page** | Edits the page text directly, signed in with GitHub | Drafts › Reader suggestions |
-| **History** | Sees every published revision of a page and what changed | Read only |
+| **Note to the authors** (Contribute menu) | Sends a correction or a note through a short form, without any account (a name is optional and is shown publicly if given) | Drafts › Written suggestions |
+| **Edit this page** (Contribute menu) | Edits the page text directly, signed in with GitHub | Drafts › Reader suggestions |
+| **History** (⋯ menu) | Opens the page as it was at each publish, with what changed marked; steps through the versions on a timeline and compares any two. The book's **/history** shows every page by month | Read only |
 | **Paragraph numbers** | Cites a paragraph precisely; can be switched off | Read only |
 
-A reader who suggests or edits anonymously may give a name; if they do, it is shown publicly in the page's history. Readers can also browse the book's concept graph and, from the portal, every book on the platform.
+Margin comments are coming soon for classes. A reader who suggests or edits anonymously may give a name; if they do, it is shown publicly in the page's history. Readers can also browse the book's concept graph and, from the portal, every book on the platform.
 
 ## P. Good habits and troubleshooting
 
